@@ -6,7 +6,7 @@ const records = document.querySelector('#records');
 const message = document.querySelector('#message');
 function save() { localStorage.setItem('gitPracticeStudents', JSON.stringify(students)); }
 function render() {
-  records.replaceChildren();
+  records.replacestudent();
   for (const student of filterStudents(students)) {
     const row = records.insertRow();
     for (const value of [student.roll, student.name, student.department]) row.insertCell().textContent = value;
