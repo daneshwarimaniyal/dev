@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Management</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Student Management System</h1><p>Git collaboration practice project</p></header><main>
+<section><h2>Dashboard</h2><p>Total students: <strong id="count">0</strong></p></section>
+<section><h2>Add Student</h2><form id="student-form"><input id="name" placeholder="Student name" aria-label="Student name" required><input id="roll" placeholder="Roll number" aria-label="Roll number" required><select id="department" aria-label="Department" required><option value="">Select department</option><option>CSE</option><option>ECE</option><option>ME</option><option>Civil</option></select><button>Add Student</button></form></section>
+<section><h2>Student Records</h2><input id="search" placeholder="Search students" aria-label="Search students"><p id="message" role="status"></p><div class="table-wrap"><table><thead><tr><th>Roll No.</th><th>Name</th><th>Department</th><th>Action</th></tr></thead><tbody id="records"></tbody></table></div></section>
+</main><script src="script.js"></script></body></html>
